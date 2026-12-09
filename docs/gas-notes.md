@@ -22,7 +22,7 @@ The mapping uses one slot for `total`, one for `released`, and packed slots for 
 
 ## Event log
 
-`ScheduleCreated`, `Released`, `BatchReleased`, and `Revoked` are the audit trail. `Released` carries the beneficiary, amount, and block timestamp. `BatchReleased` adds the operator, count, and total amount for cron-style jobs that release several schedules in one transaction.
+`ScheduleCreated`, `Released`, `BatchReleased`, and `Revoked` are the audit trail. `Released` carries the beneficiary, amount, and block timestamp. `BatchReleased` adds the operator, count, and total amount for cron-style jobs that release several schedules in one transaction. `Revoked` records unvested tokens returned to the owner and is emitted once per schedule.
 
 ## Batch notes
 
